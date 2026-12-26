@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Visual drone roof inspections and photographic reports across Ipswich and Suffolk.">
+<title>Aerial Roof Surveys | Ipswich & Suffolk</title>
+<style>
+:root{--navy:#142638;--navy2:#1d3549;--gold:#d8a957;--ink:#18232d;--muted:#65727e;--paper:#f5f7f8;--line:#e1e6e9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{background:var(--navy);color:#fff;border-bottom:1px solid #ffffff20;position:sticky;top:0;z-index:10}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.07em;font-size:14px}.mark{width:38px;height:38px;border:1px solid var(--gold);border-radius:10px;display:grid;place-items:center;color:var(--gold);font-size:19px}.navlinks{display:flex;gap:28px;font-size:13px;color:#d7e0e7}.menu-toggle{display:none;background:transparent;border:1px solid #ffffff55;color:#fff;border-radius:4px;padding:8px 11px;font-size:18px;cursor:pointer}.navlinks a:hover{color:var(--gold)}.navcta,.btn{background:var(--gold);color:#172838;padding:12px 18px;border-radius:4px;font-weight:750;font-size:13px;display:inline-block;border:0;cursor:pointer}
+.hero{background:linear-gradient(120deg,var(--navy),#203b50);color:white;padding:100px 0 90px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #ffffff12;border-radius:50%;right:-130px;top:-130px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff05}
+.eyebrow{color:var(--gold);font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,72px);line-height:1.04;letter-spacing:-.045em;max-width:760px;margin:18px 0}.hero p{font-size:18px;color:#d5e0e8;max-width:610px;margin:0 0 30px}.hero-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.btn-outline{border:1px solid #ffffff70;color:#fff;padding:11px 18px;border-radius:4px;font-size:13px;font-weight:700}.hero-note{margin-top:54px;border-top:1px solid #ffffff25;padding-top:18px;color:#b9c8d2;font-size:12px;letter-spacing:.04em}
+section{padding:82px 0}.section-kicker{color:#9a7134;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.section-title{font-size:clamp(30px,4vw,44px);line-height:1.12;letter-spacing:-.035em;margin:12px 0 16px;color:var(--navy)}.intro{max-width:650px;color:var(--muted);font-size:16px}
+.services{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}.card{background:#fff;border:1px solid var(--line);padding:26px;border-radius:8px}.icon{width:42px;height:42px;border-radius:8px;background:#f6eedf;color:#916b31;display:grid;place-items:center;font-size:20px;margin-bottom:20px}.card h3{margin:0 0 9px;color:var(--navy);font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:38px}.step{border-top:2px solid var(--gold);padding-top:18px}.step b{font-size:12px;color:#a47a3a;letter-spacing:.12em}.step h3{font-size:17px;color:var(--navy);margin:10px 0 7px}.step p{font-size:14px;color:var(--muted);margin:0}
+.report{background:var(--navy);color:#fff}.report .section-title{color:#fff}.report .intro{color:#c8d4dc}.reportbox{margin-top:34px;background:#fff;color:var(--ink);border-radius:8px;padding:28px;max-width:760px}.reporthead{display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);padding-bottom:18px}.reporthead strong{color:var(--navy);letter-spacing:.06em}.tag{font-size:10px;color:#87652f;background:#f7efdf;padding:6px 9px;border-radius:20px;font-weight:800}.reportrows{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}.reportrows h4{margin:0 0 6px;color:var(--navy)}.reportrows p{margin:0;color:var(--muted);font-size:13px}.notice{font-size:12px;color:#77828b;margin-top:20px;border-top:1px solid var(--line);padding-top:15px}
+.about{background:#f7f8f9}.about-inner{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.principles{display:grid;gap:14px}.principle{display:flex;gap:13px;align-items:flex-start;background:white;padding:16px;border:1px solid var(--line);border-radius:7px}.tick{color:#987139;font-weight:900}.principle b{display:block;color:var(--navy);font-size:14px}.principle span{color:var(--muted);font-size:13px}
+.interactive{background:#f7f8f9}.estimator{margin-top:32px;max-width:820px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px;box-shadow:0 12px 35px #10283a0b}.estimate-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.estimate-result{margin-top:8px;padding:20px;border-radius:8px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.estimate-result strong{font-size:30px;color:var(--gold)}.estimate-result small{display:block;color:#d0dbe2}.estimate-note{font-size:12px;color:var(--muted);margin-top:12px}.faq-list{max-width:820px;margin-top:28px;display:grid;gap:10px}.faq-list details{border:1px solid var(--line);border-radius:7px;padding:16px 18px;background:#fff}.faq-list summary{cursor:pointer;font-weight:750;color:var(--navy)}.faq-list details p{margin:12px 0 0;color:var(--muted);font-size:14px}.contact{background:#fff}.contactgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;margin-top:32px}.contactinfo{color:var(--muted);font-size:14px}.form{background:var(--paper);padding:26px;border-radius:8px;border:1px solid var(--line)}label{display:block;font-size:12px;font-weight:750;color:var(--navy);margin:0 0 6px}input,textarea,select{width:100%;border:1px solid #d6dde2;border-radius:4px;padding:12px;font:inherit;font-size:14px;background:#fff;margin-bottom:16px}textarea{min-height:110px;resize:vertical}.form small{color:var(--muted);display:block;margin-top:12px;font-size:11px}
+footer{background:#0d1d2a;color:#b9c5cd;padding:28px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:white;letter-spacing:.08em}
+@media(max-width:800px){.menu-toggle{display:block}.nav{position:relative}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:var(--navy2);padding:18px 20px;flex-direction:column;gap:15px;border-radius:0 0 8px 8px}.navlinks.open{display:flex}.cards{grid-template-columns:1fr 1fr}.process-grid{grid-template-columns:1fr 1fr}.about-inner,.contactgrid{grid-template-columns:1fr;gap:30px}.hero{padding:75px 0}.reportrows{grid-template-columns:1fr}}
+@media(max-width:520px){.estimate-grid{grid-template-columns:1fr}.estimator{padding:18px}.cards,.process-grid{grid-template-columns:1fr}.navcta{padding:10px 12px;font-size:11px}.brand{font-size:12px}.wrap{width:min(100% - 30px,1120px)}section{padding:62px 0}.hero h1{font-size:44px}}
+</style>
+<style>
+
+/* Premium visual refresh */
+:root{
+ --navy:#101f30;--navy2:#1a3045;--gold:#d6ad68;--ink:#172536;
+ --muted:#657486;--paper:#f4f6f8;--line:#e3e8ed;--white:#fff;
+}
+body{font-family:Inter,"Segoe UI",Arial,sans-serif;letter-spacing:-.012em;color:var(--ink)}
+.wrap{width:min(1160px,calc(100% - 48px))}
+header{background:rgba(13,29,44,.97);backdrop-filter:blur(14px);box-shadow:0 8px 28px #07152220}
+.nav{height:82px}
+.brand{font-size:13px;letter-spacing:.11em;line-height:1.25}
+.mark{width:43px;height:43px;border-radius:12px;background:#ffffff0a;border-color:#d6ad68;color:#e6c58e;font-size:17px;font-weight:800}
+.navlinks{gap:30px;font-size:13px;font-weight:600}
+.navlinks a{transition:color .2s ease}
+.navcta,.btn{border-radius:6px;background:linear-gradient(135deg,#e6c58e,#c99b51);box-shadow:0 7px 18px #b98d4b26;transition:transform .2s ease,box-shadow .2s ease,filter .2s ease}
+.navcta:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px #b98d4b40;filter:brightness(1.04)}
+.hero{padding:122px 0 104px;background:
+ radial-gradient(ellipse at 78% 42%,#36536c70 0%,transparent 38%),
+ linear-gradient(118deg,#0e1d2c 0%,#1c354b 62%,#203d52 100%)}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(90deg,transparent,#000 55%,#000);opacity:.35}
+.hero:after{width:560px;height:560px;border-color:#d6ad6820;right:-170px;top:-170px;box-shadow:0 0 0 65px #ffffff06,0 0 0 130px #ffffff04}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#e6c58e;letter-spacing:.2em}
+.eyebrow:before{content:"";width:26px;height:1px;background:var(--gold)}
+.hero h1{max-width:780px;font-size:clamp(48px,6.3vw,78px);line-height:1.01;letter-spacing:-.055em;margin:22px 0}
+.hero p{font-size:19px;line-height:1.75;color:#d4dee7;max-width:630px}
+.hero-actions{gap:16px}
+.hero .btn{padding:15px 22px}
+.btn-outline{padding:14px 21px;border-radius:6px;border-color:#ffffff55;transition:background .2s ease,border .2s ease}
+.btn-outline:hover{background:#ffffff12;border-color:#e6c58e}
+.hero-note{margin-top:62px;padding-top:22px;font-size:11px;letter-spacing:.13em;color:#c0ccd6}
+section{padding:94px 0}
+.section-kicker{letter-spacing:.2em;color:#a47a3c}
+.section-title{font-size:clamp(32px,4vw,48px);letter-spacing:-.05em;margin:14px 0 18px}
+.intro{line-height:1.85;font-size:16px;color:#687789}
+.cards{gap:20px;margin-top:44px}
+.card{border:1px solid #e6eaee;border-radius:12px;padding:30px;box-shadow:0 8px 24px #14263808;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px #14263812;border-color:#d8c39e}
+.icon{width:48px;height:48px;border-radius:12px;background:#f7f0e4;color:#98713b;font-size:22px}
+.card h3{font-size:19px;letter-spacing:-.025em}
+.card p,.step p{line-height:1.8}
+.process-grid{gap:24px;margin-top:44px}
+.step{border-top:2px solid #d6ad68;padding:22px 18px 0 0}
+.step b{font-size:11px;letter-spacing:.16em}
+.step h3{font-size:18px;letter-spacing:-.02em}
+.interactive,.services{background:linear-gradient(180deg,#f7f8fa,#f1f4f6)}
+.estimator{max-width:900px;border-radius:14px;padding:32px;box-shadow:0 18px 48px #10283a0d;border-color:#e5e9ed}
+input,textarea,select{border-radius:7px;border-color:#d8e0e6;padding:13px 14px;transition:border-color .2s ease,box-shadow .2s ease}
+input:focus,textarea:focus,select:focus{outline:none;border-color:#b99051;box-shadow:0 0 0 3px #d6ad6825}
+.estimate-result{border-radius:10px;padding:23px 24px;background:linear-gradient(115deg,#102235,#1c3b52)}
+.estimate-result strong{font-size:34px;color:#e6c58e}
+.faq-list{gap:12px}
+.faq-list details{border-radius:9px;padding:19px 21px;box-shadow:0 4px 14px #14263805;transition:border-color .2s ease}
+.faq-list details[open]{border-color:#d6ad68}
+.faq-list summary{font-size:15px}
+.report{background:linear-gradient(120deg,#101f30,#1b354a)}
+.reportbox{border-radius:12px;padding:32px;box-shadow:0 20px 50px #07152230}
+.reportrows{gap:24px}
+.about{background:#f5f7f8}
+.principle{border-radius:10px;padding:19px;box-shadow:0 5px 16px #14263806}
+.contactgrid{gap:64px}
+.form{border-radius:12px;padding:30px;background:#f5f7f8}
+.contactinfo{line-height:1.9}
+footer{background:#0b1926;padding:34px 0}
+footer .foot{align-items:center}
+@media(max-width:800px){
+ .wrap{width:min(100% - 36px,1160px)}
+ .nav{height:72px}
+ .navlinks{gap:16px}
+ .hero{padding:86px 0 78px}
+ section{padding:72px 0}
+ .contactgrid{gap:28px}
+}
+@media(max-width:520px){
+ .wrap{width:calc(100% - 32px)}
+ .hero{padding:76px 0 68px}
+ .hero h1{font-size:46px}
+ .hero p{font-size:16px}
+ .hero-note{line-height:1.9;margin-top:42px}
+ section{padding:64px 0}
+ .estimator,.form{padding:21px}
+ .navcta{font-size:10px;padding:10px}
+ .brand{font-size:11px}
+}
+
+</style>
+<style>
+
+/* Extra visual character: technical survey patterns and depth */
+.hero{
+  isolation:isolate;
+  background:
+    radial-gradient(circle at 78% 34%,rgba(214,173,104,.18),transparent 23%),
+    radial-gradient(circle at 88% 82%,rgba(86,137,171,.22),transparent 30%),
+    linear-gradient(118deg,#0b1928 0%,#173047 58%,#23465d 100%);
+}
+.hero:before{
+  z-index:-1;opacity:.52;
+  background-image:
+    linear-gradient(rgba(222,234,243,.075) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(222,234,243,.075) 1px,transparent 1px);
+  background-size:42px 42px;
+  mask-image:linear-gradient(90deg,transparent 5%,#000 48%,#000);
+}
+.hero:after{
+  width:510px;height:510px;right:-95px;top:-125px;
+  border:1px solid rgba(230,197,142,.28);
+  box-shadow:0 0 0 24px rgba(255,255,255,.025),0 0 0 70px rgba(255,255,255,.025),0 0 0 118px rgba(255,255,255,.018);
+}
+.hero .wrap:after{
+  content:"";
+  position:absolute;z-index:-1;right:2%;top:4%;width:min(38vw,410px);height:300px;
+  opacity:.34;pointer-events:none;
+  background:
+   linear-gradient(150deg,transparent 49.6%,#e6c58e 50%,transparent 50.5%) 0 0/100% 100%,
+   linear-gradient(30deg,transparent 49.6%,#e6c58e 50%,transparent 50.5%) 0 0/100% 100%,
+   repeating-linear-gradient(0deg,transparent 0 37px,rgba(230,197,142,.28) 38px 39px);
+  clip-path:polygon(50% 0,100% 28%,100% 100%,0 100%,0 28%);
+  border-bottom:1px solid rgba(230,197,142,.45);
+}
+.hero-note{display:flex;flex-wrap:wrap;gap:12px 30px}
+.hero-note span{display:inline-flex;align-items:center;gap:9px}
+.hero-note span:before{content:"";width:6px;height:6px;background:#e6c58e;transform:rotate(45deg)}
+.section-kicker{display:inline-flex;align-items:center;gap:10px}
+.section-kicker:before{content:"";height:1px;width:24px;background:#c79b58}
+.services,.interactive,.about{
+ background-image:
+  radial-gradient(rgba(20,38,56,.055) .8px,transparent .8px),
+  linear-gradient(135deg,rgba(255,255,255,.82),rgba(239,243,246,.9));
+ background-size:16px 16px,auto;
+}
+.card{position:relative;overflow:hidden}
+.card:after{
+ content:"";position:absolute;right:-35px;bottom:-42px;width:125px;height:125px;
+ border:1px solid rgba(196,154,87,.18);border-radius:50%;
+ box-shadow:0 0 0 14px rgba(196,154,87,.035),0 0 0 29px rgba(196,154,87,.025);
+ pointer-events:none;
+}
+.icon{box-shadow:inset 0 0 0 1px rgba(191,148,78,.13)}
+.step{position:relative}
+.step:after{content:"";display:block;width:42px;height:3px;background:linear-gradient(90deg,#d6ad68,transparent);margin-top:18px}
+.report{position:relative;overflow:hidden}
+.report:before{
+ content:"";position:absolute;inset:0;opacity:.12;pointer-events:none;
+ background:repeating-linear-gradient(135deg,transparent 0 22px,rgba(255,255,255,.22) 23px 24px);
+ mask-image:linear-gradient(90deg,#000,transparent 75%);
+}
+.report .wrap{position:relative}
+.reportbox{position:relative;border:1px solid rgba(214,173,104,.35)}
+.reportbox:before{content:"";position:absolute;top:0;left:28px;right:28px;height:3px;background:linear-gradient(90deg,#d6ad68,transparent)}
+.estimator,.form{box-shadow:0 16px 42px rgba(16,35,53,.075)}
+.principle{border-left:3px solid #d6ad68}
+footer{position:relative;overflow:hidden}
+footer:before{content:"";position:absolute;inset:0;opacity:.13;background:repeating-linear-gradient(135deg,transparent 0 20px,#d6ad68 21px 22px);mask-image:linear-gradient(90deg,transparent,#000)}
+footer .wrap{position:relative}
+@media(max-width:800px){
+ .hero .wrap:after{right:-8%;top:0;width:46vw;height:220px;opacity:.2}
+}
+@media(max-width:520px){
+ .hero .wrap:after{right:-20%;top:8%;width:62vw;height:180px;opacity:.13}
+ .hero:after{right:-250px}
+}
+
+</style>
+<style>
+
+/* Dark, continuous visual theme — remove the bright white panels */
+:root{
+ --paper:#101d2a;--white:#172839;--ink:#edf2f6;--muted:#b5c1cc;--line:#314354;
+}
+body{background:#101d2a;color:#edf2f6}
+section{background-color:#101d2a;color:#edf2f6}
+.services,.interactive,.about{
+ background-color:#132435;
+ background-image:
+  radial-gradient(rgba(214,173,104,.075) .8px,transparent .8px),
+  linear-gradient(135deg,#132435,#172b3d);
+ background-size:16px 16px,auto;
+}
+.card,.estimator,.form,.principle,.faq-list details,.reportbox{
+ background:#1a3043;color:#edf2f6;border-color:#34495b;
+}
+.card p,.step p,.intro,.contactinfo,.faq-list details p,
+.reportbox p,.reportbox li,.principle p{color:#bdc9d3}
+.card h3,.step h3,.faq-list summary,.form label{color:#f1f4f7}
+.icon{background:#2b3d4e;color:#e6c58e}
+input,textarea,select{
+ background:#102233;color:#f3f6f8;border-color:#43586a;
+}
+input::placeholder,textarea::placeholder{color:#9eacb8}
+input:focus,textarea:focus,select:focus{border-color:#d6ad68}
+.faq-list details{box-shadow:0 8px 24px #07152235}
+.faq-list details[open]{border-color:#c99b51}
+.report{background:linear-gradient(120deg,#0b1928,#1a354b)}
+.reportbox{background:#172c3e}
+.about{background-color:#132435}
+.contact{background-color:#101d2a}
+.contact .form{background:#1a3043}
+footer{background:#081521}
+.navlinks a{color:#d7e0e7}
+.navlinks a:hover{color:#e6c58e}
+@media(max-width:800px){
+ .navlinks{background:#102235;border:1px solid #34495b}
+ .navlinks a{color:#edf2f6}
+}
+
+</style>
+<style>
+
+/* White service/content tiles for clearer contrast against the dark page */
+.card{
+  background:#ffffff !important;
+  color:#172536 !important;
+  border-color:#e5e9ed !important;
+  box-shadow:0 12px 30px rgba(0,0,0,.16);
+}
+.card h3{color:#172536 !important}
+.card p{color:#5e6d7b !important}
+.card:after{border-color:rgba(196,154,87,.22)}
+.icon{background:#f7f0e4 !important;color:#98713b !important}
+.principle{
+  background:#ffffff !important;
+  color:#172536 !important;
+  border-color:#e5e9ed !important;
+  border-left-color:#d6ad68 !important;
+}
+.principle h3{color:#172536 !important}
+.principle p{color:#5e6d7b !important}
+
+</style>
+<style>
+
+/* Keep the white tiles specifically in the "A closer look" services section */
+#services .card{
+  background:#ffffff !important;
+  color:#172536 !important;
+  border-color:#e5e9ed !important;
+}
+#services .card h3{color:#172536 !important}
+#services .card p{color:#5e6d7b !important}
+#services .card .icon{background:#f7f0e4 !important;color:#98713b !important}
+section:not(#services) .card{
+  background:#1a3043 !important;
+  color:#edf2f6 !important;
+  border-color:#34495b !important;
+}
+section:not(#services) .card h3{color:#f1f4f7 !important}
+section:not(#services) .card p{color:#bdc9d3 !important}
+
+</style>
+<style>
+
+/* Improve heading contrast across every dark section */
+h1,h2,h3,h4,h5,h6,
+.section-title,
+section h2,section h3,
+.report h2,.report h3,
+.about h2,.about h3,
+.contact h2,.contact h3{
+  color:#f5f7fa !important;
+}
+.hero h1,.hero h2,.hero h3{color:#ffffff !important}
+.section-kicker,.eyebrow{color:#e6c58e !important}
+
+/* Preserve readable dark headings on the intentionally white service tiles */
+#services .card h1,#services .card h2,#services .card h3,
+#services .card h4,#services .card h5,#services .card h6{
+  color:#172536 !important;
+}
+.principle h1,.principle h2,.principle h3,
+.principle h4,.principle h5,.principle h6{
+  color:#172536 !important;
+}
+
+</style>
+<style>
+
+/* Refined Aerial Roof Surveys brand lock-up */
+.brand{
+ display:flex;align-items:center;gap:13px;text-decoration:none!important;
+ color:#fff!important;letter-spacing:0!important;line-height:1;
+}
+.brand-emblem{
+ width:52px;height:52px;display:grid;place-items:center;flex:0 0 52px;
+ border:1px solid rgba(230,197,142,.65);border-radius:13px;
+ background:linear-gradient(145deg,rgba(230,197,142,.15),rgba(255,255,255,.025));
+ box-shadow:inset 0 0 18px rgba(230,197,142,.07),0 5px 18px rgba(0,0,0,.16);
+}
+.brand-emblem svg{width:39px;height:39px;fill:none;stroke:#e6c58e;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.brand-copy{display:flex;flex-direction:column;gap:3px}
+.brand-copy strong{font-size:15px;font-weight:850;letter-spacing:.13em;color:#fff}
+.brand-copy b{font-size:13px;font-weight:650;letter-spacing:.29em;color:#e6c58e}
+.brand-copy small{margin-top:4px;font-size:8px;font-weight:650;letter-spacing:.16em;color:#aebdca}
+footer .foot strong{display:inline-block;font-size:17px;letter-spacing:.16em;color:#fff;margin-bottom:6px}
+@media(max-width:520px){
+ .brand{gap:9px}
+ .brand-emblem{width:43px;height:43px;flex-basis:43px;border-radius:11px}
+ .brand-emblem svg{width:33px;height:33px}
+ .brand-copy strong{font-size:12px;letter-spacing:.1em}
+ .brand-copy b{font-size:11px;letter-spacing:.25em}
+ .brand-copy small{font-size:7px;letter-spacing:.1em}
+}
+
+</style>
+<style>
+
+/* Rebuilt annotated-photo section */
+.annotation-showcase{
+ margin-top:30px;padding:34px;border:1px solid #34495b;border-radius:14px;
+ background:linear-gradient(135deg,#172d40,#102233);box-shadow:0 18px 44px rgba(0,0,0,.18)
+}
+.annotation-heading{max-width:680px;margin-bottom:28px}
+.annotation-heading h3{font-size:clamp(25px,3vw,36px);line-height:1.1;letter-spacing:-.04em;color:#fff;margin:12px 0}
+.annotation-heading p{color:#bdc9d3;line-height:1.8;margin:0}
+.annotation-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:stretch}
+.survey-visual{padding:18px;border:1px solid #405669;border-radius:10px;background:#0c1c2a;min-width:0}
+.survey-topline,.survey-legend{display:flex;justify-content:space-between;gap:12px;color:#9eafbd;font-size:9px;font-weight:800;letter-spacing:.15em}
+.roof-plan{height:245px;margin:16px 0;position:relative;overflow:hidden;border-radius:7px;
+ background:linear-gradient(145deg,#243d50,#172d40);
+ background-image:linear-gradient(rgba(220,232,241,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(220,232,241,.055) 1px,transparent 1px);
+ background-size:22px 22px}
+.roof-plane{position:absolute;background:repeating-linear-gradient(0deg,#8e7158 0 13px,#765a44 14px 15px);border:2px solid #d2b18a;box-shadow:0 12px 25px #0005}
+.roof-plane-main{width:62%;height:65%;left:18%;top:18%;transform:skewY(-13deg);clip-path:polygon(0 14%,78% 0,100% 78%,22% 100%)}
+.roof-plane-side{width:28%;height:53%;right:12%;top:29%;transform:skewY(17deg);opacity:.9;clip-path:polygon(0 0,100% 20%,83% 100%,0 78%)}
+.roof-ridge{position:absolute;left:26%;top:27%;width:50%;height:2px;background:#f0d5ae;transform:rotate(-13deg);box-shadow:0 0 10px #f0d5ae66}
+.roof-marker{position:absolute;display:grid;place-items:center;width:35px;height:35px;border-radius:50%;background:#e5bd79;border:3px solid #fff;color:#172536;font-size:10px;font-weight:900;box-shadow:0 4px 12px #0007}
+.marker-one{left:35%;top:32%}.marker-two{left:61%;top:53%}.marker-three{left:75%;top:28%}
+.roof-compass{position:absolute;right:13px;top:12px;display:flex;flex-direction:column;align-items:center;color:#aebdca;font-size:9px;font-weight:800}
+.roof-compass span{font-size:19px;color:#e6c58e}
+.survey-legend{align-items:center;letter-spacing:.04em;font-size:9px}
+.survey-legend span:first-child{display:flex;align-items:center;gap:8px}
+.survey-legend i{width:8px;height:8px;border-radius:50%;background:#e5bd79;display:inline-block}
+.annotation-notes{display:flex;flex-direction:column;justify-content:center;gap:19px}
+.annotation-note{display:flex;gap:14px;align-items:flex-start}
+.note-number{width:34px;height:34px;flex:0 0 34px;display:grid;place-items:center;border:1px solid #c99b51;border-radius:50%;color:#e6c58e;font-size:11px;font-weight:800}
+.annotation-note b{display:block;color:#fff;font-size:14px;margin:1px 0 5px}
+.annotation-note p{color:#bdc9d3;font-size:12px;line-height:1.7;margin:0}
+.annotation-disclaimer{border-top:1px solid #3b5061;padding-top:14px;color:#91a2b0;font-size:10px;line-height:1.6}
+@media(max-width:760px){
+ .annotation-showcase{padding:22px}
+ .annotation-layout{grid-template-columns:1fr}
+ .roof-plan{height:210px}
+}
+@media(max-width:460px){
+ .annotation-showcase{padding:17px}
+ .survey-visual{padding:12px}
+ .survey-topline,.survey-legend{font-size:8px}
+ .roof-plan{height:185px}
+}
+
+</style>
+<style>
+
+/* Sample report heading and labels: white lettering inside defined shapes */
+.report .report-heading,
+.report .report-title,
+.report .report-label,
+.report .eyebrow,
+.report .section-kicker,
+.report .sample-label{
+ color:#ffffff !important;
+}
+.report .report-heading{
+ display:inline-flex;flex-direction:column;gap:8px;
+ padding:20px 24px;border:1px solid rgba(230,197,142,.65);
+ border-radius:12px;background:linear-gradient(135deg,#20394e,#13283a);
+ box-shadow:0 10px 28px rgba(0,0,0,.2);
+}
+.report .report-title{
+ display:block;font-size:clamp(23px,3vw,34px);font-weight:850;
+ letter-spacing:.08em;line-height:1.15;
+}
+.report .sample-label{
+ display:inline-flex;align-items:center;justify-content:center;
+ width:max-content;max-width:100%;padding:7px 12px;
+ border:1px solid #d6ad68;border-radius:5px;
+ background:#263f53;color:#fff!important;
+ font-size:10px;font-weight:800;letter-spacing:.18em;
+}
+.report .reportbox h3,.report .reportbox h4{color:#fff!important}
+.report .reportbox .report-label{color:#fff!important}
+
+</style>
+<style>
+
+/* Three separate white-on-navy shapes for the sample report heading */
+.reportbox .reporthead-shaped{
+ display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;
+ gap:12px;border:0;padding:0 0 22px;margin-bottom:22px;
+}
+.reporthead-shaped .report-brand-shape,
+.reporthead-shaped .report-subtitle-shape,
+.reporthead-shaped .report-template-shape{
+ display:inline-flex;align-items:center;justify-content:center;
+ min-height:48px;padding:12px 18px;
+ color:#fff!important;background:linear-gradient(135deg,#203d55,#102438);
+ border:1px solid rgba(214,173,104,.8);border-radius:9px;
+ box-shadow:0 7px 18px rgba(10,28,44,.14);
+ text-align:center;
+}
+.reporthead-shaped .report-brand-shape{
+ font-size:15px;font-weight:850;letter-spacing:.13em;
+}
+.reporthead-shaped .report-subtitle-shape{
+ font-size:14px;font-weight:700;letter-spacing:.025em;
+}
+.reporthead-shaped .report-template-shape{
+ font-size:10px;font-weight:850;letter-spacing:.16em;
+ background:linear-gradient(135deg,#29465c,#172f43);
+}
+@media(max-width:520px){
+ .reportbox .reporthead-shaped{align-items:stretch;flex-direction:column}
+ .reporthead-shaped .report-brand-shape,
+ .reporthead-shaped .report-subtitle-shape,
+ .reporthead-shaped .report-template-shape{width:100%}
+}
+
+</style>
+<style>
+
+/* Click-through report slides */
+.report-tabs{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 18px}
+.report-tab{
+ appearance:none;cursor:pointer;min-height:54px;padding:13px 19px;
+ color:#fff!important;background:linear-gradient(135deg,#203d55,#102438);
+ border:1px solid rgba(214,173,104,.8);border-radius:9px;
+ box-shadow:0 7px 18px rgba(10,28,44,.14);
+ font:800 12px/1.35 inherit;letter-spacing:.07em;text-align:center;
+ transition:transform .2s ease,background .2s ease,border-color .2s ease;
+}
+.report-tab:hover{transform:translateY(-2px);border-color:#f0d39f}
+.report-tab.active{background:linear-gradient(135deg,#d6ad68,#b88945);color:#142536!important;border-color:#f1d29c;box-shadow:0 8px 20px #0003}
+.report-tab:focus-visible{outline:3px solid #f0d39f;outline-offset:3px}
+.report-slide{
+ min-height:285px;padding:28px;border:1px solid #405669;border-radius:12px;
+ background:linear-gradient(135deg,#172f43,#102233);box-shadow:inset 0 1px #ffffff08;
+}
+.report-slide[hidden]{display:none}
+.slide-kicker{font-size:10px;font-weight:850;letter-spacing:.17em;color:#e6c58e;margin-bottom:12px}
+.report-slide h3{font-size:clamp(24px,3vw,34px);color:#fff;margin:0 0 10px;letter-spacing:-.035em}
+.slide-lead{max-width:720px;color:#c0ccd6;line-height:1.75;margin:0 0 23px}
+.slide-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.slide-facts div{padding:16px;border:1px solid #3b5367;border-radius:9px;background:#0d2030}
+.slide-facts b,.slide-facts span{display:block}
+.slide-facts b{color:#fff;font-size:13px;margin-bottom:7px}
+.slide-facts span{color:#b9c6d0;font-size:12px;line-height:1.65}
+.report-document{display:grid;gap:0;border-top:1px solid #3c5366}
+.document-row{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid #3c5366}
+.document-row>span{flex:0 0 34px;height:34px;border:1px solid #c99b51;border-radius:50%;display:grid;place-items:center;color:#e6c58e;font-size:11px;font-weight:850}
+.document-row b{color:#fff;font-size:13px}
+.document-row p{margin:4px 0 0;color:#b9c6d0;font-size:12px;line-height:1.65}
+.template-preview{padding:19px;border:1px solid #506477;border-radius:9px;background:#f4f6f8;color:#172536}
+.template-preview-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px;border-bottom:2px solid #d4ad6c}
+.template-preview-head b{font-size:13px;letter-spacing:.12em;color:#172536}
+.template-preview-head span{font-size:8px;font-weight:850;letter-spacing:.1em;color:#80643d;text-align:right}
+.template-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:15px 0}
+.template-meta small,.template-meta b{display:block}
+.template-meta small{font-size:8px;letter-spacing:.1em;color:#7b8792;margin-bottom:4px}
+.template-meta b{font-size:11px;color:#24384a}
+.template-placeholder{padding:13px;margin-top:9px;border:1px dashed #9aa8b4;border-radius:6px;background:#fff}
+.template-placeholder span{font-size:9px;font-weight:850;letter-spacing:.1em;color:#98713b}
+.template-placeholder p{margin:5px 0 0;font-size:11px;color:#596a78}
+@media(max-width:650px){
+ .report-tabs{display:grid;grid-template-columns:1fr}
+ .report-tab{width:100%}
+ .report-slide{padding:20px}
+ .slide-facts{grid-template-columns:1fr}
+ .template-meta{grid-template-columns:1fr}
+ .template-preview-head{align-items:flex-start;flex-direction:column}
+}
+
+</style>
+<style>
+
+/* Ensure every chat message, including visitor replies, uses black text */
+#chatPanel .bubble,
+#chatPanel .bubble.bot,
+#chatPanel .bubble.user,
+#chatPanel .chat-messages,
+#chatPanel .chat-quick button,
+#chatPanel .chat-note{
+ color:#111827 !important;
+}
+#chatPanel .bubble.bot,
+#chatPanel .bubble.user{
+ background:#ffffff !important;
+ border:1px solid #d9e0e5 !important;
+}
+#chatPanel .chat-top strong{color:#ffffff!important}
+#chatPanel .chat-top small{color:#d4dee7!important}
+
+</style>
+<style>
+
+.package-clarity{
+ margin:22px 0;padding:22px 24px;border:1px solid #c99b51;border-radius:10px;
+ background:#1a3043;color:#edf2f6;box-shadow:0 10px 24px #07152224;
+}
+.package-clarity strong{display:block;color:#fff;font-size:16px;margin-bottom:12px}
+.package-clarity p{margin:8px 0;color:#c3ced7;font-size:13px;line-height:1.7}
+.package-clarity b{color:#e6c58e}
+.package-clarity small{display:block;margin-top:12px;padding-top:12px;border-top:1px solid #405669;color:#aebdca;line-height:1.6}
+
+</style>
+<style>
+
+/* Make price calculator field labels larger, brighter and easier to read */
+.estimator label,
+.estimator .field-label,
+.estimator .form-label,
+.estimator strong,
+.estimator .label{
+ color:#ffffff !important;
+ font-size:16px !important;
+ font-weight:800 !important;
+ letter-spacing:.025em;
+}
+.estimator label{display:block;margin-bottom:9px}
+.estimator select,.estimator input{
+ font-size:15px;
+}
+@media(max-width:520px){
+ .estimator label,.estimator .field-label,.estimator .form-label,.estimator .label{
+  font-size:17px !important;
+ }
+}
+
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home" aria-label="Aerial Roof Surveys home">
+    <span class="brand-emblem" aria-hidden="true">
+      <svg viewBox="0 0 64 64" role="img">
+        <path d="M8 31.5 32 12l24 19.5" />
+        <path d="M16 29v23h32V29" />
+        <path d="M25 52V38h14v14" />
+        <path d="M6 20h10M48 20h10M32 5v8" />
+        <circle cx="32" cy="5" r="2.5" />
+      </svg>
+    </span>
+    <span class="brand-copy"><strong>AERIAL ROOF</strong><b>SURVEYS</b><small>DRONE INSPECTIONS · SUFFOLK</small></span>
+  </a>
+  <nav class="navlinks" id="siteNav"><a href="#services">Services</a><a href="#process">How it works</a><a href="#report">Reports</a><a href="#about">About</a><a href="#estimate">Price guide</a></nav>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <a class="navcta" href="#contact">REQUEST A QUOTE</a>
+</div></header>
+<main id="home">
+<section class="hero"><div class="wrap">
+  <div class="eyebrow">Drone roof inspections · Ipswich & Suffolk</div>
+  <h1>A clearer view of your roof.</h1>
+  <p>Visual roof inspections using drone photography, with clear findings and an easy-to-understand photographic report.</p>
+  <div class="hero-actions"><a class="btn" href="#contact">REQUEST AN INSPECTION</a><a class="btn-outline" href="#services">EXPLORE SERVICES</a></div>
+  <div class="hero-note">LOCAL SERVICE &nbsp;·&nbsp; PHOTOGRAPHIC REPORTS &nbsp;·&nbsp; NO NEED TO CLIMB ONTO THE ROOF</div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="section-kicker">What we offer</div><h2 class="section-title">A closer look, from a safer position.</h2>
+  <p class="intro">Aerial Roof Surveys provides visual drone imagery to help property owners and property professionals see accessible roof areas and identify visible issues that may need further attention.</p>
+  <div class="cards">
+    <article class="card"><div class="icon">⌂</div><h3>Residential roof imagery</h3><p>Photographs of visible roof slopes, ridges, chimneys and other accessible features.</p></article>
+    <article class="card"><div class="icon">◎</div><h3>Visual condition checks</h3><p>We look for visible signs such as displaced or missing tiles, damaged flashing and surface deterioration.</p></article>
+    <article class="card"><div class="icon">▤</div><h3>Annotated photo reports</h3><p>Receive photographs marked with numbered circles, arrows and short notes to highlight areas that may need attention, alongside a clear written summary.</p></article>
+  </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <div class="section-kicker">Simple process</div><h2 class="section-title">From enquiry to report.</h2>
+  <p class="intro">A straightforward service designed to give you useful visual information about your roof.</p>
+  <div class="process-grid">
+    <div class="step"><b>01 / ENQUIRE</b><h3>Tell us about the property</h3><p>Share the address, roof type and what you would like us to look at.</p></div>
+    <div class="step"><b>02 / PLAN</b><h3>We check the operation</h3><p>We assess airspace, weather, site conditions and whether the inspection can be carried out safely and legally.</p></div>
+    <div class="step"><b>03 / CAPTURE</b><h3>Visual drone inspection</h3><p>Where suitable, we capture photographs of the agreed roof areas from safe positions.</p></div>
+    <div class="step"><b>04 / REPORT</b><h3>Receive your findings</h3><p>We provide a photographic report describing visible observations and any recommended follow-up.</p></div>
+  </div>
+</div></section>
+
+
+<section class="interactive" id="estimate"><div class="wrap">
+  <div class="section-kicker">Interactive price guide</div>
+  <h2 class="section-title">Get an instant guide price.</h2>
+  <p class="intro">Choose the type of inspection you are considering. This is an indicative guide using the proposed starting prices, not a confirmed quotation.</p>
+  <div class="estimator">
+    <div class="estimate-grid">
+      <div><label for="propertyType">Property type</label>
+        <select id="propertyType"><option value="home">House / residential property</option><option value="landlord">Rental / landlord property</option><option value="commercial">Commercial building</option><option value="large">Warehouse / large site</option></select>
+      </div>
+      <div><label for="packageType">Report package</label>
+        <select id="packageType"><option value="75">Basic – overview photographs and brief visual observations (no detailed PDF report or close-up photo package)</option><option value="125" selected>Standard – detailed photographs, closer views where suitable and a structured PDF report</option><option value="175">Comprehensive – detailed photographs, annotated findings and a fuller written PDF report</option></select>
+      </div>
+    </div>
+    <div class="estimate-result" aria-live="polite">
+      <div><small id="estimateLabel">Indicative residential guide price</small><strong id="estimatePrice">£125</strong></div>
+      <button class="btn" type="button" id="estimateEnquire">ASK ABOUT THIS PACKAGE</button>
+    </div>
+    <p class="estimate-note">
+<div class="package-clarity">
+  <strong>What’s included at each level?</strong>
+  <p><b>Basic:</b> an overview of the roof and brief visual observations only. It does not include a detailed PDF report, annotated findings or a dedicated close-up photo package.</p>
+  <p><b>Standard:</b> more detailed photographs, closer views where safely achievable and a structured PDF report.</p>
+  <p><b>Comprehensive:</b> detailed photographs, annotated images and a fuller written report.</p>
+  <small>Close-up views depend on safe operating conditions, camera capability and the roof layout. All findings describe visible observations, not a structural diagnosis.</small>
+</div>
+
+Larger commercial properties and complex sites are quoted individually. Final pricing depends on roof size, layout, location, flight suitability and the agreed scope. No inspection is confirmed until accepted by the business.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="section-kicker">Common questions</div><h2 class="section-title">Good to know before you enquire.</h2>
+  <div class="faq-list">
+    <details><summary>Can a drone find a roof leak?</summary><p>A drone can photograph visible roof features and may show signs that warrant further checks. It cannot reliably confirm hidden leaks or diagnose the cause of water ingress.</p></details>
+    <details><summary>Will I receive a report?</summary><p>The standard and comprehensive packages are proposed to include a written PDF report. The report describes visible observations from the imagery, rather than providing a structural survey or guarantee.</p></details>
+    <details><summary>Do you inspect every property?</summary><p>Not necessarily. Each job must be assessed for airspace, weather, site conditions, privacy and applicable aviation requirements. If a safe and lawful flight is not suitable, the work should not proceed.</p></details>
+    <details><summary>How do I arrange an inspection?</summary><p>Use the enquiry form with the property town or postcode and a short description of the roof. An inspection is only booked once availability, suitability and the price have been confirmed.</p></details>
+  </div>
+</div></section>
+
+<section class="report" id="report"><div class="wrap">
+  <div class="section-kicker">Clear documentation</div><h2 class="section-title">More than just photographs.</h2>
+  <p class="intro">The aim is to make the imagery useful. Reports can organise photographs by roof area, describe visible observations and highlight where a qualified roofing contractor may need to investigate further.</p>
+  <div class="reportbox">
+    <div class="report-tabs" role="tablist" aria-label="Sample report sections">
+      <button class="report-tab active" id="report-tab-brand" type="button" role="tab" aria-selected="true" aria-controls="report-slide-brand" data-slide="brand">AERIAL ROOF SURVEYS</button>
+      <button class="report-tab" id="report-tab-layout" type="button" role="tab" aria-selected="false" aria-controls="report-slide-layout" data-slide="layout">Sample report layout</button>
+      <button class="report-tab" id="report-tab-template" type="button" role="tab" aria-selected="false" aria-controls="report-slide-template" data-slide="template">ILLUSTRATIVE TEMPLATE</button>
+    </div>
+    <div class="report-slide" id="report-slide-brand" role="tabpanel" aria-labelledby="report-tab-brand">
+      <div class="slide-kicker">01 / ABOUT THE SERVICE</div>
+      <h3>AERIAL ROOF SURVEYS</h3>
+      <p class="slide-lead">A clear, photographic view of accessible roof areas — presented in a straightforward report.</p>
+      <div class="slide-facts">
+        <div><b>Visual inspection</b><span>Drone photographs of agreed, accessible roof areas.</span></div>
+        <div><b>Clear presentation</b><span>Images grouped and labelled so the areas viewed are easy to follow.</span></div>
+        <div><b>Useful record</b><span>A written summary of visible observations and suggested follow-up.</span></div>
+      </div>
+    </div>
+    <div class="report-slide" id="report-slide-layout" role="tabpanel" aria-labelledby="report-tab-layout" hidden>
+      <div class="slide-kicker">02 / WHAT THE REPORT CONTAINS</div>
+      <h3>Sample report layout</h3>
+      <p class="slide-lead">A typical report can be organised into four easy-to-read parts.</p>
+      <div class="report-document">
+        <div class="document-row"><span>01</span><div><b>Property overview</b><p>Property reference, inspection date, weather notes and the roof areas included in the agreed inspection.</p></div></div>
+        <div class="document-row"><span>02</span><div><b>Photographic findings</b><p>Selected images with captions, roof-area labels and clear image references.</p></div></div>
+        <div class="document-row"><span>03</span><div><b>Visible observations</b><p>Factual descriptions of visible features, such as displaced tiles, damaged flashing or surface wear where these can be seen.</p></div></div>
+        <div class="document-row"><span>04</span><div><b>Suggested next steps</b><p>Areas that may benefit from maintenance or assessment by a suitably qualified roofing professional.</p></div></div>
+      </div>
+    </div>
+    <div class="report-slide" id="report-slide-template" role="tabpanel" aria-labelledby="report-tab-template" hidden>
+      <div class="slide-kicker">03 / EXAMPLE DOCUMENT</div>
+      <h3>ILLUSTRATIVE TEMPLATE</h3>
+      <p class="slide-lead">This is an example of how a completed report could be presented. It is not a real property inspection.</p>
+      <div class="template-preview">
+        <div class="template-preview-head"><b>AERIAL ROOF SURVEYS</b><span>EXAMPLE REPORT · NOT A CUSTOMER RECORD</span></div>
+        <div class="template-meta"><div><small>PROPERTY</small><b>Example property</b></div><div><small>INSPECTION DATE</small><b>To be completed</b></div><div><small>AREAS VIEWED</small><b>To be completed</b></div></div>
+        <div class="template-placeholder"><span>PHOTO / FINDING 01</span><p>Inspection photograph and factual observation would appear here.</p></div>
+        <div class="template-placeholder"><span>SUMMARY & NEXT STEPS</span><p>Summary of visible observations and any recommended specialist follow-up.</p></div>
+      </div>
+    </div>
+    <div class="annotation-showcase">
+      <div class="annotation-heading">
+        <div class="section-kicker">A clearer picture</div>
+        <h3>See exactly what we see.</h3>
+        <p>Your report brings the roof imagery and written observations together, so areas of interest are easy to locate and understand.</p>
+      </div>
+      <div class="annotation-layout">
+        <div class="survey-visual" aria-label="Illustrative roof plan with numbered inspection markers">
+          <div class="survey-topline"><span>ROOF OVERVIEW</span><span>ILLUSTRATIVE EXAMPLE</span></div>
+          <div class="roof-plan">
+            <div class="roof-plane roof-plane-main"></div>
+            <div class="roof-plane roof-plane-side"></div>
+            <div class="roof-ridge"></div>
+            <div class="roof-marker marker-one">01</div>
+            <div class="roof-marker marker-two">02</div>
+            <div class="roof-marker marker-three">03</div>
+            <div class="roof-compass">N<span>↑</span></div>
+          </div>
+          <div class="survey-legend"><span><i></i> Numbered points link to report notes</span><span>SCHEMATIC ONLY</span></div>
+        </div>
+        <div class="annotation-notes">
+          <div class="annotation-note"><span class="note-number">01</span><div><b>Location marker</b><p>A numbered marker identifies the relevant area in the photograph.</p></div></div>
+          <div class="annotation-note"><span class="note-number">02</span><div><b>What is visible</b><p>A short, factual note describes the feature or visible condition.</p></div></div>
+          <div class="annotation-note"><span class="note-number">03</span><div><b>Suggested follow-up</b><p>Where appropriate, the report can highlight an area for a roofing professional to assess more closely.</p></div></div>
+          <div class="annotation-disclaimer">Illustrative layout only. This is not a customer inspection or a diagnosis of roof condition.</div>
+        </div>
+      </div>
+    </div>
+    <div class="notice">Illustrative report structure only. No customer inspections or results are represented here.</div>
+  </div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap about-inner">
+  <div><div class="section-kicker">Local service</div><h2 class="section-title">Serving Ipswich and Suffolk.</h2><p class="intro">Aerial Roof Surveys is being established to provide a practical visual inspection service for homeowners, landlords and property professionals. We believe in clear communication, careful flight planning and honest reporting.</p></div>
+  <div class="principles">
+    <div class="principle"><div class="tick">✓</div><div><b>Safety-led planning</b><span>Every proposed flight is assessed for suitability before work is accepted.</span></div></div>
+    <div class="principle"><div class="tick">✓</div><div><b>Clear, honest findings</b><span>Reports distinguish visible observations from issues that need specialist assessment.</span></div></div>
+    <div class="principle"><div class="tick">✓</div><div><b>Respect for privacy</b><span>Imagery is focused on the agreed property and handled with privacy in mind.</span></div></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="section-kicker">Get in touch</div><h2 class="section-title">Tell us what you need inspected.</h2><p class="intro">Send an enquiry and we can discuss the property, the areas you want viewed and whether a drone inspection is suitable.</p>
+  <div class="contactgrid">
+    <div class="contactinfo"><h3 style="color:var(--navy)">Request a quotation</h3><p>Currently preparing to launch. Contact details and booking arrangements can be added here before the website goes live.</p><p><b>Service area</b><br>Ipswich and surrounding areas of Suffolk</p><p><b>Email</b><br>[Add your business email]</p><p><b>Telephone</b><br>[Add your business telephone]</p></div>
+    <form class="form" onsubmit="event.preventDefault();const d=new FormData(this);const body=`Name: ${d.get('name')}%0D%0AEmail: ${d.get('email')}%0D%0AProperty location: ${d.get('location')}%0D%0AService: ${d.get('service')}%0D%0AMessage: ${d.get('message')}`;window.location.href=`mailto:YOUR-EMAIL@example.com?subject=Roof%20inspection%20enquiry&body=${body}`;">
+      <label for="name">Your name</label><input id="name" name="name" placeholder="Full name" required>
+      <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+      <label for="location">Property location</label><input id="location" name="location" placeholder="Town or postcode">
+      <label for="service">What do you need?</label><select id="service" name="service"><option>Residential roof inspection</option><option>Property imagery</option><option>Commercial roof enquiry</option><option>Other</option></select>
+      <label for="message">Tell us a little more</label><textarea id="message" name="message" placeholder="Describe the property and what you would like checked."></textarea>
+      <button class="btn" type="submit">PREPARE EMAIL ENQUIRY</button>
+      <small>This form currently opens your email app. Replace the placeholder email address in the website code before publishing.</small>
+    </form>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>AERIAL ROOF SURVEYS</strong><br>Visual drone inspections · Ipswich & Suffolk</div><div>© <span id="year">2026</span> Aerial Roof Surveys. All rights reserved.</div></div></footer>
+
+<style>
+.chat-launch{position:fixed;right:22px;bottom:22px;z-index:30;background:var(--gold);color:#172838;border:0;border-radius:999px;padding:14px 19px;font-weight:800;box-shadow:0 8px 28px #0b1b2a35;cursor:pointer}
+.chat-panel{position:fixed;right:22px;bottom:84px;width:min(370px,calc(100vw - 28px));height:510px;max-height:calc(100vh - 115px);background:#fff;border:1px solid var(--line);border-radius:13px;box-shadow:0 18px 55px #0b1b2a35;z-index:31;display:none;overflow:hidden;flex-direction:column}
+.chat-panel.open{display:flex}.chat-top{background:var(--navy);color:white;padding:17px;display:flex;justify-content:space-between;align-items:center}.chat-top small{display:block;color:#c7d4dd;font-size:11px;margin-top:3px}.chat-close{background:transparent;color:white;border:0;font-size:23px;cursor:pointer}.chat-messages{padding:15px;overflow:auto;flex:1;background:#f7f8f9;display:flex;flex-direction:column;gap:10px}.bubble{max-width:88%;padding:10px 12px;border-radius:11px;font-size:13px;white-space:pre-wrap}.bot{background:white;border:1px solid var(--line);align-self:flex-start}.user{background:var(--navy);color:white;align-self:flex-end}.chat-quick{display:flex;gap:7px;flex-wrap:wrap;padding:9px 13px;background:#fff;border-top:1px solid var(--line)}.chat-quick button{border:1px solid #d9e0e5;background:#fff;border-radius:20px;padding:7px 10px;font-size:11px;cursor:pointer;color:var(--navy)}.chat-form{display:flex;gap:7px;padding:12px;border-top:1px solid var(--line)}.chat-form input{margin:0;min-width:0;flex:1;width:100%;padding:12px 11px;border:1px solid #cbd5dc;border-radius:5px;background:#fff;color:#18232d;font-size:14px;line-height:1.4;outline:none;pointer-events:auto}.chat-form input:focus{border-color:#b68b36;box-shadow:0 0 0 2px #b68b3626}.chat-form input::placeholder{color:#687782;opacity:1}.chat-form button{border:0;border-radius:5px;background:var(--gold);padding:0 14px;font-weight:800;cursor:pointer}.chat-note{padding:0 13px 10px;color:#75818b;font-size:10px;background:white}
+</style>
+<button class="chat-launch" id="chatLaunch" aria-label="Open customer chat">✦ Ask us a question</button>
+<div class="chat-panel" id="chatPanel" role="dialog" aria-label="Aerial Roof Surveys customer assistant">
+ <div class="chat-top"><div><strong> Aerial Roof Surveys assistant</strong><small>Ask about inspections and quotations</small></div><button class="chat-close" id="chatClose" aria-label="Close chat">×</button></div>
+ <div class="chat-messages" id="chatMessages"><div class="bubble bot">Hello! I'm the Aerial Roof Surveys website assistant. I can help with general questions about visual drone roof inspections in Ipswich and Suffolk, and help you prepare an enquiry. What would you like to know?</div></div>
+ <div class="chat-quick">
+  <button data-q="What does a roof inspection include?">What's included?</button>
+  <button data-q="How much does an inspection cost?">Prices</button>
+  <button data-q="How do I book an inspection?">Booking</button>
+  <button data-q="What can a drone detect?">What can you see?</button>
+  <button data-q="Can I get a quote for a warehouse?">Large site quote</button>
+ </div>
+ <form class="chat-form" id="chatForm"><input id="chatInput" type="text" aria-label="Your question" placeholder="Type your question..." autocomplete="off" enterkeyhint="send" required style="color:#18232d;background:#ffffff;caret-color:#142638;"><button type="submit">Send</button></form>
+ <div class="chat-note">Automated website demo. It does not provide roofing, structural or emergency advice.</div>
+</div>
+<script>
+(function(){
+ const menuButton=document.getElementById('menuToggle'), siteNav=document.getElementById('siteNav');
+ menuButton.addEventListener('click',()=>{const open=siteNav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.textContent=open?'×':'☰';});
+ siteNav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{siteNav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.textContent='☰';}));
+ const property=document.getElementById('propertyType'), pack=document.getElementById('packageType');
+ const price=document.getElementById('estimatePrice'), label=document.getElementById('estimateLabel');
+ function updateEstimate(){
+   const custom=['commercial','large'].includes(property.value);
+   price.textContent=custom?'Individual quote':'£'+pack.value;
+   label.textContent=custom?'Custom quotation required':'Indicative residential guide price';
+ }
+ property.addEventListener('change',updateEstimate);pack.addEventListener('change',updateEstimate);
+ document.getElementById('estimateEnquire').addEventListener('click',()=>{
+   const service=document.getElementById('service'), message=document.getElementById('message');
+   const custom=['commercial','large'].includes(property.value);
+   service.value=custom?'Commercial roof enquiry':'Residential roof inspection';
+   message.value=`I'm interested in the ${custom?'individual quotation':('£'+pack.value+' guide package')} for a ${property.options[property.selectedIndex].text.toLowerCase()}. Please contact me to discuss suitability and the final quote.`;
+   document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+   document.getElementById('name').focus({preventScroll:true});
+ });
+})();
+(function(){
+ const panel=document.getElementById('chatPanel');
+ const messagesEl=document.getElementById('chatMessages');
+ const input=document.getElementById('chatInput');
+ const form=document.getElementById('chatForm');
+ const sendButton=form.querySelector('button[type="submit"]');
+ const history=[];
+
+ document.getElementById('chatLaunch').addEventListener('click',()=>{
+   panel.classList.add('open');
+   window.setTimeout(()=>input.focus(),80);
+ });
+ document.getElementById('chatClose').addEventListener('click',()=>panel.classList.remove('open'));
+
+ function addMessage(message, role){
+   const bubble=document.createElement('div');
+   bubble.className='bubble '+role;
+   bubble.textContent=message;
+   messagesEl.appendChild(bubble);
+   messagesEl.scrollTop=messagesEl.scrollHeight;
+   return bubble;
+ }
+
+ function offlineReply(question){
+   const q=question.toLowerCase();
+   if(/price|cost|charge|how much/.test(q)) return "Our guide prices are: Basic residential roof inspection £75 (photographs and general visual observations); Standard inspection £125 (detailed photographs and a PDF report); Comprehensive inspection £175 (multiple roof areas and an annotated report). Larger sites, commercial buildings, warehouses or complex properties are quoted individually. These are proposed starting prices; the final quote is confirmed after we review the job.";
+   if(/warehouse|commercial|industrial|large site|larger site|factory|business premises|big site/.test(q)) return "Larger sites, warehouses, factories and commercial properties need an individual quotation because the area, roof layout and flight requirements vary. Please use the Request a Quote form with the site address or postcode, approximate building or roof size, number of buildings and what you need inspected.";
+   if(/book|booking|appointment|arrange/.test(q)) return "To request an inspection, please use the enquiry form and include the property town or postcode and what you would like inspected. An inspection is not booked until the business confirms it.";
+   if(/include|report|receive/.test(q)) return "A visual drone inspection may provide photographs of agreed roof areas and a report describing visible observations and suggested next steps. It is not a structural survey or a guarantee that the roof is defect-free.";
+   if(/detect|see|look|broken|damage|tile|leak/.test(q)) return "Drone photographs may show obvious missing or displaced tiles, visible cracks, damaged flashing, moss and visible gutter debris. They cannot reliably identify hidden leaks, concealed damage or every hairline crack. A qualified roofer should assess suspected defects.";
+   if(/area|where|suffolk|ipswich|cover/.test(q)) return "The planned service area is Ipswich and surrounding parts of Suffolk. Please provide the property town or postcode through the enquiry form so coverage can be checked.";
+   if(/licen|legal|permission|privacy|neighbour/.test(q)) return "Each proposed flight needs checks for current CAA rules, airspace, aircraft category, permissions, weather, site safety, insurance and privacy. We only intend to accept work that can be carried out lawfully and safely.";
+   return "Thanks for your question. Aerial Roof Surveys is being established to offer visual drone roof inspections around Ipswich and Suffolk. I can help with general questions about inspections, reports and enquiries. For a property-specific request, please use the Request a Quote form. You can send another question here at any time.";
+ }
+
+ function sendMessage(rawMessage){
+   const question=(rawMessage || '').trim();
+   if(!question || sendButton.disabled) return false;
+
+   addMessage(question,'user');
+   history.push({role:'user',content:question});
+   input.value='';
+   sendButton.disabled=true;
+   sendButton.textContent='Sending…';
+
+   (async()=>{
+     try{
+       const response=await fetch('/api/chat',{
+         method:'POST',
+         headers:{'Content-Type':'application/json'},
+         body:JSON.stringify({messages:history.slice(-12)})
+       });
+       if(!response.ok) throw new Error('Chat service unavailable');
+       const data=await response.json();
+       const reply=(data.reply || '').trim();
+       if(!reply) throw new Error('Empty assistant response');
+       addMessage(reply,'bot');
+       history.push({role:'assistant',content:reply});
+     }catch(error){
+       const reply=offlineReply(question);
+       addMessage(reply,'bot');
+       history.push({role:'assistant',content:reply});
+     }finally{
+       sendButton.disabled=false;
+       sendButton.textContent='Send';
+       input.focus();
+       messagesEl.scrollTop=messagesEl.scrollHeight;
+     }
+   })();
+   return true;
+ }
+ form.addEventListener('submit',event=>{
+   event.preventDefault();
+   event.stopPropagation();
+   sendMessage(input.value);
+ });
+ input.addEventListener('keydown',event=>{
+   if(event.key==='Enter' && !event.shiftKey){
+     event.preventDefault();
+     form.requestSubmit(sendButton);
+   }
+ });
+ document.querySelectorAll('.chat-quick button').forEach(button=>{
+   button.addEventListener('click',()=>sendMessage(button.dataset.q || button.textContent));
+ });
+})();
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+
+<style>
+#chatInput,#chatInput:focus,#chatInput:active{color:#18232d!important;background:#fff!important;-webkit-text-fill-color:#18232d!important;opacity:1!important}#chatInput::placeholder{color:#7b8791!important;-webkit-text-fill-color:#7b8791!important;opacity:1}
+.chat-form button:disabled{opacity:.65;cursor:wait}.chat-form input:disabled{opacity:.75}
+</style>
+
+<script>
+(function(){
+  const tabs = Array.from(document.querySelectorAll('.report-tab'));
+  const slides = Array.from(document.querySelectorAll('.report-slide'));
+  if (!tabs.length || !slides.length) return;
+  function showSlide(name, focusTab){
+    tabs.forEach(tab => {
+      const selected = tab.dataset.slide === name;
+      tab.classList.toggle('active', selected);
+      tab.setAttribute('aria-selected', selected ? 'true' : 'false');
+      tab.tabIndex = selected ? 0 : -1;
+      if (selected && focusTab) tab.focus();
+    });
+    slides.forEach(slide => {
+      slide.hidden = slide.id !== 'report-slide-' + name;
+    });
+  }
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => showSlide(tab.dataset.slide, false));
+    tab.addEventListener('keydown', event => {
+      if (!['ArrowRight','ArrowLeft','Home','End'].includes(event.key)) return;
+      event.preventDefault();
+      let next = index;
+      if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+      if (event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
+      if (event.key === 'Home') next = 0;
+      if (event.key === 'End') next = tabs.length - 1;
+      showSlide(tabs[next].dataset.slide, true);
+    });
+  });
+  showSlide('brand', false);
+})();
+</script>
+
+</body></html>
